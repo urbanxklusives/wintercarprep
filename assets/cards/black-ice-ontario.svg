@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Black Ice in Ontario: Why Milder Days Can Still Be Dangerous">
+<rect width="1200" height="675" fill="#0d2b45"/>
+<circle cx="1010" cy="90" r="260" fill="#7fd4ff" opacity="0.22"/>
+<circle cx="1120" cy="620" r="200" fill="#7fd4ff" opacity="0.16"/>
+<rect x="0" y="0" width="1200" height="14" fill="#7fd4ff"/>
+<rect x="70" y="86" width="120" height="8" fill="#7fd4ff"/>
+<text x="70" y="150" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" letter-spacing="5" fill="#7fd4ff">WINTER CAR PREP</text>
+<text x="70" y="216" font-family="Arial,Helvetica,sans-serif" font-size="72" font-weight="800" fill="#ffffff"><tspan x="70" dy="0">BLACK ICE IN ONTARIO: WHY</tspan><tspan x="70" dy="84">MILDER DAYS CAN STILL BE</tspan><tspan x="70" dy="84">DANGEROUS</tspan></text>
+<text x="70" y="610" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" letter-spacing="3" fill="#ffffff" opacity="0.85">READ THE POST →</text>
+</svg>
